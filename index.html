@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Colégio Agrícola Manoel Moreira Pena</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-color: #f2f5f2;
+            font-family: 'Georgia', serif;
+            color: #2b2b2b;
+            line-height: 1.6;
+            padding: 20px;
+        }
+
+        header {
+            background-color: #1e4620;
+            color: #ecf0f1;
+            text-align: center;
+            max-width: 800px;
+            margin: 0 auto 20px auto;
+            padding: 30px 20px;
+            border-radius: 12px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .header-img {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 3px solid #f39c12;
+        }
+
+        header h1 {
+            font-size: 2.2rem;
+            color: #f39c12;
+        }
+
+        header p {
+            font-size: 1.1rem;
+            font-style: italic;
+            color: #d1e7dd;
+        }
+
+        main {
+            background-color: #ffffff;
+            color: #333333;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+            border-left: 6px solid #2e7d32;
+        }
+
+        article h2 {
+            font-size: 1.8rem;
+            color: #1e4620;
+            margin-bottom: 8px;
+        }
+
+        .artigo-autor {
+            font-weight: bold;
+            color: #2e7d32;
+            font-size: 0.95rem;
+            margin-bottom: 20px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        article p {
+            font-size: 1.1rem;
+            margin-bottom: 25px;
+            text-align: justify;
+        }
+
+        .btn-reacao {
+            background-color: #e8f5e9;
+            border: 2px solid #a5d6a7;
+            padding: 8px 16px;
+            border-radius: 20px;
+            cursor: pointer;
+            font-size: 1rem;
+            transition: all 0.2s ease;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            color: #1b5e20;
+        }
+
+        .btn-reacao:hover {
+            background-color: #2e7d32;
+            color: #ffffff;
+            border-color: #2e7d32;
+        }
+
+        .btn-reacao span {
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <img class="header-img" src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=300&q=80" alt="Campo agrícola e natureza">
+        <div>
+            <h1>Colégio Agrícola Manoel Moreira Pena</h1>
+            <p>Tradição, inovação e sustentabilidade no ensino agropecuário</p>
+        </div>
+    </header>
+
+    <main>
+        <article>
+            <h2>Bem-vindos ao Nosso Campo de Aprendizado</h2>
+            <p class="artigo-autor">Por: Comunidade Escolar</p>
+            <p>Seja bem-vindo ao portal do Colégio Agrícola Manoel Moreira Pena! Aqui, unimos a teoria da sala de aula com a prática do campo. Nosso compromisso é formar profissionais capacitados para impulsionar o agronegócio, respeitando o meio ambiente e promovendo o desenvolvimento sustentável. Acompanhe nossas novidades, projetos e rotina agrícola!</p>
+            
+            <button class="btn-reacao">
+                🌱 <span id="contador">0</span>
+            </button>
+        </article>
+    </main>
+
+    <script>
+        const botao = document.querySelector(".btn-reacao");
+        const contador = document.querySelector("#contador");
+
+        let quantidade = 0;
+
+        botao.addEventListener("click", () => {
+            quantidade++;
+            contador.textContent = quantidade;
+        });
+    </script>
+
+</body>
+</html>
+
